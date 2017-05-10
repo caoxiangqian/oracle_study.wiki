@@ -12,3 +12,17 @@ CREATE USER user
    TEMPORARY TABLESPACE  tablespace
    QUOTA { size_clause | UNLIMITED } ON tablespace;
 ```
+
+* Example
+```SQL
+-- 创建一个用户
+CREATE USER caoxiangqian
+IDENTIFIED BY cxqpwd
+DEFAULT TABLESPACE NBA_DATA_TBSP
+TEMPORARY TABLESPACE TMP_TBSP
+QUOTA UNLIMITED ON NBA_DATA_TBSP;
+
+-- 给用操作数据库的权限
+grant resource, connect to caoxiangqian;
+
+```
