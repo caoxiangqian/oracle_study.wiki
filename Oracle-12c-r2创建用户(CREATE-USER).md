@@ -25,4 +25,9 @@ QUOTA UNLIMITED ON NBA_DATA_TBSP;
 -- 给用操作数据库的权限
 grant resource, connect to caoxiangqian;
 
+-- 测试
+create table test (id number(11), name varchar2(16 char));
+insert into test values (11111, 'caoxiangqian');
+select * from test;
+
 ```
